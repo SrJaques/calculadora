@@ -1,0 +1,82 @@
+// lista de nomes
+
+let nomes = ["Alice", "Bob", "Charlie", "Diana", "Eve"];
+for (let i = 0; i < nomes.length; i++) {
+    console.log(nomes[i]);
+}
+
+// 2 adicionar e remover itens
+
+let frutas = ["maçã", "banana", "laranja"];
+// Adicionar itens
+frutas.push("uva"); // adiciona no final
+frutas.unshift("morango"); // adiciona no início
+// Remover itens
+frutas.pop(); // remove do final
+frutas.shift(); // remove do início
+console.log("depos", frutas);
+
+// 3 contar itns  do array
+
+let cidades= ["Nova York", "Los Angeles", "Chicago", "Houston", "Phoenix"];
+console.log("Cidades total:", cidades.length);
+
+// 4 somar todos os numeros
+
+let numeros = [10 , 20, 30, 40, 50, 60, 70, 80, 90, 100];
+let soma = 0;
+for (let i = 0; i < numeros.length; i++) {
+    soma += numeros[i];
+}
+console.log("Soma total:", soma);
+
+// 5 media de notas
+
+let notas = [7.5, 8.0, 6.5, 9.0, 7.0];
+let somaNotas = 0;
+for (let i = 0; i < notas.length; i++) {
+    somaNotas += notas[i];
+}
+let media = somaNotas / notas.length;
+console.log("Média das notas:", media);
+
+// 6 mensagens com forEach
+let usuarios = ["João", "Maria", "Pedro", "Ana"];
+usuarios.forEach(function(usuario) {
+    console.log("Bem-vindo, " + usuario + "!");
+});
+
+// 7 descontos co map
+
+let precos = [100, 200, 300, 400, 500];
+let precosComDesconto = precos.map(function(preco) {
+    return preco * 0.9; // aplica 10% de desconto
+});
+console.log("Preços com desconto:", precosComDesconto);
+
+// 8 filtrar maioes de idade
+
+let idades = [15, 22, 17, 30, 19, 25];
+let maioresDeIdade = idades.filter(function(idade) {
+    return idade >= 18;
+});
+console.log("Maiores de idade:", maioresDeIdade);
+
+// 9 carrinho de compras
+
+let carrinho = [50, 30,  20, 100, 80];
+let total = 0;
+for (let i = 0; i < carrinho.length; i++) {
+    total += carrinho[i];
+}
+let totalComDesconto = total * 0.9; // aplica 10% de desconto
+console.log("Total do carrinho:", total);
+console.log("Total com desconto:", totalComDesconto);
+
+// 10 lista de taredas
+
+let tarefas = ["Estudar", "Trabalhar", "Exercitar", "Ler", "Dormir"];
+let concluidas = tarefas.filter(function(tarefa, index) {
+    return index % 2 === 0; // seleciona tarefas com índice par
+});
+console.log("Tarefas concluídas:", concluidas);
